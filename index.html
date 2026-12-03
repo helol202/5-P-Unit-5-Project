@@ -23,14 +23,14 @@ Select TWO Additional Features to Add
     .uno {
       margin: 30px;
       padding: 10px;
-      border: 5px;
       background-color: transparent;
-      width: 300px;
-      height: 200px;
-      border: 1px solid #f1f1f1;
+      width: 200px;
+      height: 270px;
+      border: 5px;
+      perspective: 1000px;
     }
 
-    .una-frente {
+    .una-fachada {
       background-color: transparent;
       position: relative;
       width: 100%;
@@ -40,21 +40,99 @@ Select TWO Additional Features to Add
       transform-style: preserve-3d;
     }
 
-    .uno:hover .una-frente {
-  transform: rotateY(180deg);}
+    .uno:hover .una-fachada {
+  transform: rotateY(180deg);
+    }
 
-  
+    .uno-frente, .uno-atras {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+
+    .uno-atras {
+      background-color: rgb(11, 5, 36);
+      color: white;
+      transform: rotateY(180deg);
+    }
 
     .dos {
       margin: 30px;
       padding: 10px;
+      background-color: transparent;
       border: 5px;
+      width: 200px;
+      height: 270px;
+      perspective: 1000px;
     }
+
+    .dos-fachada {
+      background-color: transparent;
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+    }
+
+    .dos:hover .dos-fachada {
+  transform: rotateY(180deg);
+    }
+
+    .dos-frente, .dos-atras {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+
+    .dos-atras {
+      background-color: rgb(255, 30, 30);
+      color: white;
+      transform: rotateY(180deg);
+    }
+    
 
     .tres {
       margin: 30px;
       padding: 10px;
+      background-color: transparent;
       border: 5px;
+      width: 200px;
+      height: 270px;
+      perspective: 1000px;
+    }
+
+    .tres-fachada {
+      background-color: transparent;
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+    }
+
+    .tres:hover .tres-fachada {
+  transform: rotateY(180deg);
+    }
+
+    .tres-frente, .tres-atras {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+
+    .tres-atras {
+      background-color: rgb(255, 139, 30);
+      color: white;
+      transform: rotateY(180deg);
     }
 
     .album-un {
@@ -93,18 +171,22 @@ Select TWO Additional Features to Add
 <h1>Mi <span class="titulo">proyecto</span> sobre mis <span class="titulo">albumes</span> y <span class="titulo">peliculas</span> favoritas </h1>
 <p>En este proyecto, describire mis albumes musicas y peliculas favoritas. Yo miro mucho peliculas todos los fines de semana; con mis amigos, con mis hermanos y por mi cuenta. Yo puedo ver peliculas sobre amor, sobre muerte, con temas social, y temas religioso y disfrutolos. Me gusta muchos tipos de peliculas, aqui hay algunos.</p>
 <div class="uno">
-  <div class="una-frente">
-    <p>Pelicula 1; Lecciones de Oscuridad por Werner Herzog</p>
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW-ejclqlLzjm1Dej9QpXmoT5I9hLbzecG5nDwxvbaOH02Dgq8ysyiPyLzr3kN_jnwax0n&s=10" width="200">
+  <div class="una-fachada">
+    <div class="uno-atras"><p>Pelicula 1; Lecciones de Oscuridad por Werner Herzog. Este documental es sobre yacimientos petrolíferos en Kuwait y los bomberos quien apagar los incendios de petróleo.</p></div>
+    <div class="uno-frente"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW-ejclqlLzjm1Dej9QpXmoT5I9hLbzecG5nDwxvbaOH02Dgq8ysyiPyLzr3kN_jnwax0n&s=10" width="200"></div>
   </div>
 </div>
 <div class="dos">
-  <p>Pelicula 2; La Caida por Tarsem Singh</p>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpXzzDfL0lOEq3CgCnyH98o1TeDEm6AmqMYc9Y6FeRPg&s=10" width="200">
+  <div class="dos-fachada">
+    <div class="dos-atras"><p>Pelicula 2; La Caida por Tarsem Singh. La pelicula es sobre una cuenta donde un bandito intenta derrotar un gobernador corrupto.</p></div>
+    <div class="dos-frente"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpXzzDfL0lOEq3CgCnyH98o1TeDEm6AmqMYc9Y6FeRPg&s=10" width="200"></div>
+  </div>
 </div>
 <div class="tres">
-  <p>Pelicula 3; Habra Sangre por Paul Thomas Anderson</p>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsCvbfSKxLOWjNOUfPWnhMtxd0Jm1qSoN10VP5q2a0pg&s" width="200">
+  <div class="tres-fachada">
+    <div class="tres-atras"><p>Pelicula 3; Habra Sangre por Paul Thomas Anderson. Un especulador petrolero en el oeste aterroriza a la gente.</p></div>
+    <div class="tres-frente"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsCvbfSKxLOWjNOUfPWnhMtxd0Jm1qSoN10VP5q2a0pg&s" width="200"></div>
+  </div>
 </div>
 <p>Tambien escucho mucha musica por que me voy a poner triste si no lo escucho. Tambien escucho muschos tipos de musica, ya que no tengo ningun preferencias para genero.</p>
 <div class="album-un">
