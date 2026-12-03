@@ -24,7 +24,26 @@ Select TWO Additional Features to Add
       margin: 30px;
       padding: 10px;
       border: 5px;
+      background-color: transparent;
+      width: 300px;
+      height: 200px;
+      border: 1px solid #f1f1f1;
     }
+
+    .una-frente {
+      background-color: transparent;
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+    }
+
+    .uno:hover .una-frente {
+  transform: rotateY(180deg);}
+
+  
 
     .dos {
       margin: 30px;
@@ -74,8 +93,10 @@ Select TWO Additional Features to Add
 <h1>Mi <span class="titulo">proyecto</span> sobre mis <span class="titulo">albumes</span> y <span class="titulo">peliculas</span> favoritas </h1>
 <p>En este proyecto, describire mis albumes musicas y peliculas favoritas. Yo miro mucho peliculas todos los fines de semana; con mis amigos, con mis hermanos y por mi cuenta. Yo puedo ver peliculas sobre amor, sobre muerte, con temas social, y temas religioso y disfrutolos. Me gusta muchos tipos de peliculas, aqui hay algunos.</p>
 <div class="uno">
-  <p>Pelicula 1; Lecciones de Oscuridad por Werner Herzog</p>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW-ejclqlLzjm1Dej9QpXmoT5I9hLbzecG5nDwxvbaOH02Dgq8ysyiPyLzr3kN_jnwax0n&s=10" width="200">
+  <div class="una-frente">
+    <p>Pelicula 1; Lecciones de Oscuridad por Werner Herzog</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW-ejclqlLzjm1Dej9QpXmoT5I9hLbzecG5nDwxvbaOH02Dgq8ysyiPyLzr3kN_jnwax0n&s=10" width="200">
+  </div>
 </div>
 <div class="dos">
   <p>Pelicula 2; La Caida por Tarsem Singh</p>
